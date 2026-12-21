@@ -1,0 +1,11 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS & temporary Office lock files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
